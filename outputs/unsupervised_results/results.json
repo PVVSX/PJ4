@@ -1,0 +1,44 @@
+{
+  "best_k": 3,
+  "silhouette_kmeans": 0.08071602521704588,
+  "silhouette_agg": 0.07128555288837242,
+  "pca_variance": 0.14712469603636028,
+  "personas": {
+    "0": {
+      "size": 50,
+      "gender": "หญิง",
+      "age": "30-39",
+      "income": ">80K",
+      "coffee%": "2%",
+      "tea%": "100%",
+      "willing_rtd%": "96%",
+      "top_social": "LINE",
+      "name": "สายชาเปิดรับ",
+      "strategy": "กลุ่มเป้าหมายหลัก — ออกผลิตภัณฑ์ตรงกลุ่ม ทำโปรโมชันผ่าน LINE"
+    },
+    "1": {
+      "size": 24,
+      "gender": "หญิง",
+      "age": "23-29",
+      "income": ">80K",
+      "coffee%": "100%",
+      "tea%": "0%",
+      "willing_rtd%": "67%",
+      "top_social": "Facebook",
+      "name": "กลุ่มระมัดระวัง",
+      "strategy": "กลุ่มต้องสร้าง Awareness — เน้นโฆษณาสร้างภาพลักษณ์แบรนด์"
+    },
+    "2": {
+      "size": 93,
+      "gender": "หญิง",
+      "age": "30-39",
+      "income": ">80K",
+      "coffee%": "100%",
+      "tea%": "100%",
+      "willing_rtd%": "96%",
+      "top_social": "LINE",
+      "name": "คอกาแฟพร้อมลอง",
+      "strategy": "กลุ่มเป้าหมายหลัก — ออกผลิตภัณฑ์ตรงกลุ่ม ทำโปรโมชันผ่าน LINE"
+    }
+  }
+}

@@ -1,0 +1,219 @@
+/* 
+   =============================================
+   Premium Dark Coffee Theme (Midnight Espresso)
+   =============================================
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap');
+
+:root {
+    --bg-dark: #0f0a08;
+    --bg-glass: rgba(30, 20, 16, 0.6);
+    --border-glass: rgba(212, 163, 115, 0.15);
+    --accent-caramel: #d4a373;
+    --accent-gold: #faedcd;
+    --text-cream: #fdfbf7;
+    --text-muted: #bda79e;
+    
+    --sidebar-width: 280px;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--bg-dark);
+    background-image: 
+        radial-gradient(circle at 15% 50%, rgba(212, 163, 115, 0.05), transparent 25%),
+        radial-gradient(circle at 85% 30%, rgba(250, 237, 205, 0.05), transparent 25%);
+    background-attachment: fixed;
+    color: var(--text-cream);
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* ==================
+   Sidebar Layout
+   ================== */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: var(--sidebar-width);
+    padding: 2rem 1.5rem;
+    background: var(--bg-glass);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-right: 1px solid var(--border-glass);
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    margin-left: var(--sidebar-width);
+    padding: 2rem;
+    min-height: 100vh;
+}
+
+.sidebar-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.sidebar-brand {
+    font-weight: 800;
+    font-size: 1.5rem;
+    background: linear-gradient(135deg, var(--accent-gold), var(--accent-caramel));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 1px;
+}
+
+.nav-pills .nav-link {
+    color: var(--text-muted);
+    border-radius: 12px;
+    padding: 12px 20px;
+    margin-bottom: 10px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.nav-pills .nav-link:hover {
+    color: var(--accent-gold);
+    background: rgba(212, 163, 115, 0.1);
+    transform: translateX(5px);
+}
+
+.nav-pills .nav-link.active {
+    background: linear-gradient(135deg, rgba(212, 163, 115, 0.2), rgba(212, 163, 115, 0.05));
+    color: var(--accent-gold);
+    border: 1px solid var(--border-glass);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* ==================
+   Glassmorphism Cards
+   ================== */
+.card {
+    background: var(--bg-glass);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--border-glass);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+    border-color: rgba(212, 163, 115, 0.3);
+}
+
+.card-header {
+    background: transparent;
+    border-bottom: 1px solid var(--border-glass);
+    padding: 1.25rem 1.5rem;
+    font-weight: 600;
+    color: var(--accent-caramel);
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-title {
+    color: var(--accent-gold);
+}
+
+/* ==================
+   Typography & Elements
+   ================== */
+h1, h2, h3, h4, h5 {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 600;
+}
+
+hr {
+    border-color: var(--border-glass);
+    opacity: 1;
+}
+
+/* Custom Text Colors */
+.text-success { color: #a3b18a !important; }
+.text-warning { color: #f4a261 !important; }
+.text-primary { color: var(--accent-caramel) !important; }
+.text-muted { color: var(--text-muted) !important; }
+
+/* Image Styling */
+.img-fluid {
+    border-radius: 12px;
+    max-height: 400px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+    background: rgba(255,255,255,0.02); /* Slight background for transparent images */
+    padding: 10px;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.img-fluid:hover {
+    transform: scale(1.02);
+}
+
+/* Hero Section */
+.hero-image-container {
+    width: 100%;
+    max-height: 400px;
+    overflow: hidden;
+    border-radius: 20px;
+    margin-bottom: 2rem;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+    position: relative;
+    border: 1px solid var(--border-glass);
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 60%;
+    transition: transform 0.8s ease;
+}
+
+.hero-image-container:hover .hero-image {
+    transform: scale(1.05);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--bg-dark);
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(212, 163, 115, 0.3);
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(212, 163, 115, 0.6);
+}
+
+/* Fix text colors inside Bootstrap Cards */
+.card-body p, .card-body li, .card-body div {
+    color: var(--text-cream);
+}
+
+.text-muted {
+    color: var(--text-muted) !important;
+}
+
+/* Dark Mode Filter for Static Python Plots */
+.dark-filter {
+    filter: invert(0.9) hue-rotate(180deg) brightness(1.1) contrast(1.2);
+    border-radius: 8px;
+    mix-blend-mode: screen;
+}
